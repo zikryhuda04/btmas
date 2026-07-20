@@ -30,7 +30,4 @@ Sebuah aplikasi web internal (Dashboard) komprehensif yang dirancang untuk meman
 * [ExcelJS](https://github.com/exceljs/exceljs) - Generator file Microsoft Excel.
 * [PDFKit](https://pdfkit.org/) - Generator dokumen PDF.
 
-## 🚀 Cara Instalasi & Menjalankan Proyek
-
-Pastikan Anda sudah menginstal **Node.js** dan memiliki server Database yang berjalan di lokal Anda.
 
